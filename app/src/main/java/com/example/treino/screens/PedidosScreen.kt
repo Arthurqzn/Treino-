@@ -20,7 +20,7 @@ fun PedidosScreen(modifier: Modifier = Modifier, navController: NavController) {
     Box(
         modifier = modifier
             .fillMaxSize()
-            .background(Color(0xFFFA9A9A9))
+            .background(Color(0xFFE91E63))
             .padding(32.dp)
     ) {
         Text(
@@ -31,13 +31,13 @@ fun PedidosScreen(modifier: Modifier = Modifier, navController: NavController) {
         )
         Button(
             onClick = { navController.navigate("menu") },
-            colors = ButtonDefaults.buttonColors(Color.White),
+            colors = ButtonDefaults.buttonColors(Color.Black),
             modifier = Modifier.align(Alignment.Center)
         ) {
             Text(
                 text = "Voltar",
                 fontSize = 20.sp,
-                color = Color.Blue
+                color = Color.White
             )
         }
     }
